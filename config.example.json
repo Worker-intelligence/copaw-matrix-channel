@@ -1,0 +1,21 @@
+{
+  "channels": {
+    "matrix": {
+      "enabled": true,
+      "bot_prefix": "",
+      "filter_tool_messages": true,
+      "filter_thinking": true,
+      "dm_policy": "open",
+      "group_policy": "open",
+      "allow_from": [],
+      "deny_message": "",
+      "homeserver": "https://matrix.your-homeserver.com",
+      "user_id": "@your_bot:your-homeserver.com",
+      "access_token": "syt_YOUR_ACCESS_TOKEN_HERE",
+      "password": "",
+      "device_id": "CoPawMatrixBot",
+      "allowed_room_ids": null,
+      "sync_timeout": 30000
+    }
+  }
+}

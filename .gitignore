@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# CoPaw specific
+media/
+*.db
+chats.json
+jobs.json
+HEARTBEAT.md
+config.json
+.secret/
+
+# Testing
+test_*.py
+*.test.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive - never commit these
+access_token.txt
+token.txt
+*.key
+*.pem
